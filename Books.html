@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мої улюблені книги</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<h1 align="center">Мої улюблені книги</h1>
+<hr>
+
+<h2 align="center">Чому я люблю читати</h2>
+<p><i>Читання книг</i> приносить мені велике задоволення. Це дає можливість зануритися в <b>нові світи</b>, <i>дізнатися</i> багато цікавого та <u>розвивати</u> свою <b>уяву</b>.</p>
+<hr>
+
+<h2 align="center">Мої улюблені книги</h2>
+<ol>
+    <li>«Тореодори з Васюківки» — Всеволод Нестайко</li>
+    <li>«Мауглі» — Р. Кіплінг</li>
+    <li>«Том Сойер» — Марк Твен</li>
+</ol>
+<hr>
+
+<h2 align="center">Жанри, які я люблю</h2>
+<ul>
+    <li>Пригоди</li>
+    <li>Історичні</li>
+    <li>Детективи</li>
+</ul>
+<hr>
+
+<h2 align="center">Обкладинки книг</h2>
+<img src="тореодори.jpg" alt="Тореодори" width="200" height="300">
+<img src="Мауглі.jpg" alt="Мауглі" width="200" height="300">
+<img src="https://globusbooks.cdn.bibliopolis.com/pictures/8051.jpg?auto=webp&v=1651849483.jpg" alt="Том Сойер" width="200" height="300">
+<hr>
+
+<h2 align="center">Де купити ці книги</h2>
+<p> Ви можете придбати ці книги на 
+    <a href="https://book-ye.com.ua/" target="_blank">Книгарня Є</a>
+</p>
+<p>Ви можете придбати ці книги на 
+    <a href="https://mbooks.com.ua/" target="_blank"> Mbooks</a>
+</p>
+<p>Ви можете придбати ці книги на 
+    <a href="https://www.zlatka.com.ua//" target="_blank">Zlatka</a>
+</p>
+<hr>
+
+<h2 align="center">Інформація про книги</h2>
+
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>Назва книги</th>
+        <th>Автор</th>
+        <th>Жанр</th>
+    </tr>
+    <tr>
+        <td>Тореодори з Васюківки</td>
+        <td>Всеволод Нестайко</td>
+        <td>Пригоди</td>
+    </tr>
+    <tr>
+        <td>Мауглі</td>
+        <td>Р. Кіплінг</td>
+        <td>Пригоди</td>
+    </tr>
+    <tr>
+        <td>Том Сойер</td>
+        <td>Марк Твен</td>
+        <td>Пригоди</td>
+    </tr>
+</table>
+<hr>
+<h2>Відео про книги</h2>
+<video controls width="500" height="300">
+    <source src="Відеоогляд.mp4" type="video/mp4">
+        Ваш браузер не підтримує відтворення відео
+</video>
+<hr>
+<h2>Зворотній зв'язок</h2>
+<form action="submit_form.php" method="post">
+    <label for="name">Ім'я:</label>
+    <input type="text" id="name" name="name" required>
+    <label for="email">Електронна пошта:</label>
+    <input type="email" id="email" name="email" required>
+    <label for="age">Вік:</label>
+    <input type="number" id="age" name="age" min="0" required>
+    <label for="message">Повідомлення:</label>
+    <textarea id="message" name="message" rows="4" required></textarea>
+    <button type="submit">Відправити</button>
+</form>
+</body>
+</html>
